@@ -1,0 +1,16 @@
+{
+  "name": "velo-http",
+  "version": "0.1.0",
+  "description": "A tiny, zero-dependency web framework for Node.js with a trie router and async middleware",
+  "main": "src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/todo-api.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["http", "framework", "router", "middleware", "zero-dependency"],
+  "license": "MIT"
+}
